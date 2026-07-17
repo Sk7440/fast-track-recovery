@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileCallBar } from "@/components/mobile-call-bar";
 import { LocalBusinessJsonLd } from "@/components/structured-data";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { site } from "@/lib/site";
 
 const geistSans = Geist({
@@ -65,6 +66,7 @@ export default function RootLayout({
         <main className="flex-1 pb-16 lg:pb-0">{children}</main>
         <SiteFooter />
         <MobileCallBar />
+        <SpeedInsights />
       </body>
     </html>
   );
