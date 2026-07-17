@@ -1,26 +1,56 @@
 @import "tailwindcss";
 
+/* ---------------------------------------------------------------
+   Fast Track Recovery — brand tokens
+   Palette pulled from the logo: racing red + near-black on white.
+   Theme is LOCKED to a clean white/light surface everywhere.
+----------------------------------------------------------------- */
+@theme {
+  --color-brand: #e11924;
+  --color-brand-dark: #b3121b;
+  --color-brand-tint: #fff1f1;
+  --color-ink: #0f1115;
+  --color-ink-800: #191c22;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0f1115;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Consistent focus ring for keyboard users (a11y). */
+:where(a, button, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Subtle, tasteful entrance — enhancement only, content is visible without it.
+   Fully disabled under reduced-motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    animation: reveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  @keyframes reveal {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }
