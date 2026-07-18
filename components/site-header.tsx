@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import Link from "next/link";
 import { List, X, PhoneCall, CaretDown } from "@phosphor-icons/react/ssr";
@@ -172,7 +173,11 @@ function MobileAccordion({
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const close = () => setOpen(false);
+
+  // Portals need the DOM; only render the drawer after mount.
+  useEffect(() => setMounted(true), []);
 
   // Lock body scroll while the drawer is open.
   useEffect(() => {
@@ -240,11 +245,14 @@ export function SiteHeader() {
         </div>
       </div>
 
-      {/* Mobile drawer */}
-      <div
-        className={`fixed inset-0 z-50 lg:hidden ${open ? "" : "pointer-events-none"}`}
-        aria-hidden={!open}
-      >
+      {/* Mobile drawer — portalled to <body> so the header's backdrop-blur
+          (which creates a containing block) can't clip the fixed positioning. */}
+      {mounted &&
+        createPortal(
+          <div
+            className={`fixed inset-0 z-[60] lg:hidden ${open ? "" : "pointer-events-none"}`}
+            aria-hidden={!open}
+          >
         {/* Backdrop */}
         <div
           className={`absolute inset-0 bg-zinc-900/50 transition-opacity duration-300 ${
@@ -305,7 +313,9 @@ export function SiteHeader() {
             </a>
           </div>
         </div>
-      </div>
+          </div>,
+          document.body,
+        )}
     </header>
   );
 }
