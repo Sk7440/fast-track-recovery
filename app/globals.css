@@ -53,4 +53,20 @@ body {
       transform: translateY(0);
     }
   }
+
+  /* Page transition — replays on every route change via a pathname-keyed
+     wrapper. Skipped on first load to protect LCP. */
+  .page-transition {
+    animation: page-in 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  @keyframes page-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }

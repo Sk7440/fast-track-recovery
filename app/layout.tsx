@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileCallBar } from "@/components/mobile-call-bar";
+import { PageTransition } from "@/components/page-transition";
 import { LocalBusinessJsonLd } from "@/components/structured-data";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { site } from "@/lib/site";
@@ -63,7 +64,9 @@ export default function RootLayout({
       <body className="flex min-h-full flex-col bg-white text-ink">
         <LocalBusinessJsonLd />
         <SiteHeader />
-        <main className="flex-1 pb-16 lg:pb-0">{children}</main>
+        <main className="flex-1 pb-16 lg:pb-0">
+          <PageTransition>{children}</PageTransition>
+        </main>
         <SiteFooter />
         <MobileCallBar />
         <SpeedInsights />
