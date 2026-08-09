@@ -146,7 +146,7 @@ export default function RootLayout({
           </h1>
 
           <p style={{ margin: "0 0 16px 0", color: "#9aa0a6", fontSize: "1em" }}>
-            Check if there is a typo in abcfded.com.
+            Check if there is a typo in https://www.fasttrackrecovery.ae/.
           </p>
 
           <div style={{ marginTop: "18px" }}>
