@@ -5,7 +5,11 @@ export const site = {
   name: "Fast Track Recovery",
   tagline: "Car Towing & Roadside Assistance",
   slogan: "One Call, Complete Vehicle Solution",
-  url: "https://recoveryfasttrack.ae",
+  // Must match the domain the site is actually served from: this one value
+  // drives every canonical, og:url, sitemap entry and JSON-LD url. The old
+  // value (recoveryfasttrack.ae) does not resolve, so it was telling Google the
+  // canonical version of all 25 pages lived on a dead host.
+  url: "https://www.fasttrackrecovery.ae",
   email: "aliraza752575@gmail.com",
 
   phone: {
