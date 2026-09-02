@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle, ShieldCheck, PhoneCall } from "@phosphor-icons/react/ssr";
-import { services, site } from "@/lib/site";
+import { services, site, whatsappHref } from "@/lib/site";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { ServiceIcon } from "@/components/service-icon";
 import { CtaPair } from "@/components/cta-buttons";
@@ -103,9 +103,9 @@ export default function ServicesIndexPage() {
                   Call {site.phone.display} Now
                 </a>
                 <a
-                  href={`https://wa.me/${site.phone.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`}
+                  href={whatsappHref}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   className="flex items-center justify-center gap-2 rounded-xl border border-zinc-300 bg-white px-6 py-3.5 text-base font-semibold text-zinc-800 transition-colors hover:bg-zinc-100"
                 >
                   Message on WhatsApp

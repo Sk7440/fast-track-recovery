@@ -1,5 +1,14 @@
 import { site, services, locations } from "@/lib/site";
 
+const businessAddress = {
+  "@type": "PostalAddress",
+  streetAddress: "Dubai Festival City Mall, Ground Floor, Al Kheeran",
+  addressLocality: site.address.locality,
+  addressRegion: site.address.region,
+  addressCountry: site.address.country,
+  postalCode: "00000",
+};
+
 /**
  * LocalBusiness schema — tells Google this is a real 24/7 towing business in the UAE.
  * Uses AutoRepair + EmergencyService + LocalBusiness for maximum Google schema compliance.
@@ -18,13 +27,7 @@ export function LocalBusinessJsonLd() {
     email: site.email,
     image: `${site.url}/images/hero-flatbed-dubai.png`,
     priceRange: "$$",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Dubai Festival City Mall, Ground Floor, Al Kheeran",
-      addressLocality: site.address.locality,
-      addressRegion: site.address.region,
-      addressCountry: site.address.country,
-    },
+    address: businessAddress,
     geo: {
       "@type": "GeoCoordinates",
       latitude: site.address.geo.lat,
@@ -99,6 +102,7 @@ export function ServiceJsonLd({
       name: site.name,
       telephone: site.phone.tel,
       url: site.url,
+      address: businessAddress,
     },
   };
   return (

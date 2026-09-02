@@ -18,7 +18,7 @@ export function ContactForm() {
       `Service needed: ${need}`,
     ].filter(Boolean);
     const message = encodeURIComponent(parts.join("\n"));
-    window.open(`https://wa.me/${site.phone.whatsapp}?text=${message}`, "_blank", "noopener");
+    window.open(`https://api.whatsapp.com/send?phone=${site.phone.whatsapp}&text=${message}`, "_blank", "noopener");
   }
 
   const field =

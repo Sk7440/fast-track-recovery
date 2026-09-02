@@ -56,7 +56,7 @@ export function WhatsappButton({
     <a
       href={whatsappHref}
       target="_blank"
-      rel="noopener noreferrer"
+      rel="nofollow noopener noreferrer"
       className={`inline-flex items-center justify-center gap-2 rounded-full bg-[#22b85a] font-semibold text-white shadow-sm transition-all hover:bg-[#1ba04e] hover:shadow-md active:translate-y-px ${
         sizes[size]
       } ${full ? "w-full" : ""} ${className}`}

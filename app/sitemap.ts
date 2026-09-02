@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes = ["", "/services", "/locations", "/about", "/contact", "/blog"].map(
     (path) => ({
-      url: `${site.url}${path}`,
+      url: path === "" ? `${site.url}/` : `${site.url}${path}`,
       lastModified: now,
       changeFrequency: "weekly" as const,
       priority: path === "" ? 1 : 0.8,

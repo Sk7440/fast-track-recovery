@@ -35,8 +35,8 @@ export const site = {
 /** tel: link for click-to-call. */
 export const telHref = `tel:${site.phone.tel}`;
 
-/** wa.me link with a pre-filled message. */
-export const whatsappHref = `https://wa.me/${site.phone.whatsapp}?text=${encodeURIComponent(
+/** Direct WhatsApp API link with a pre-filled message (prevents 429 redirects). */
+export const whatsappHref = `https://api.whatsapp.com/send?phone=${site.phone.whatsapp}&text=${encodeURIComponent(
   site.whatsappMessage,
 )}`;
 

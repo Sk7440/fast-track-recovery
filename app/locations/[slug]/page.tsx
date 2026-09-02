@@ -60,6 +60,14 @@ export default async function LocationPage({
       name: site.name,
       telephone: site.phone.tel,
       url: site.url,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Dubai Festival City Mall, Ground Floor, Al Kheeran",
+        addressLocality: site.address.locality,
+        addressRegion: site.address.region,
+        addressCountry: site.address.country,
+        postalCode: "00000",
+      },
     },
   };
 
@@ -125,7 +133,26 @@ export default async function LocationPage({
         </div>
       </section>
 
-      <OtherServices heading={`Our services in ${loc.name}`} bg="white" />
+      {/* Local recovery guide details */}
+      {loc.details && loc.details.length > 0 && (
+        <section className="bg-white py-16 lg:py-24">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <span className="text-sm font-bold uppercase tracking-wider text-brand">
+              Localized Recovery Guide
+            </span>
+            <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+              24/7 Car Towing &amp; Breakdown Service in {loc.name}
+            </h2>
+            <div className="mt-6 space-y-5 text-base leading-relaxed text-zinc-700">
+              {loc.details.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <OtherServices heading={`Our services in ${loc.name}`} bg="zinc" />
 
       <FaqBlock items={loc.faqs} bg="zinc" />
 

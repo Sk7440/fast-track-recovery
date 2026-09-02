@@ -9,6 +9,7 @@ export interface Emirate {
   metaDescription: string;
   intro: string;
   areas: string[];
+  details: string[];
   faqs: { q: string; a: string }[];
 }
 
@@ -23,12 +24,17 @@ export const locations: Emirate[] = [
     intro:
       "From Sheikh Zayed Road to Downtown, Dubai Marina, Deira and Business Bay, breakdowns happen everywhere in Dubai. Based at Dubai Festival City, our team reaches you fast anywhere in the emirate for towing, recovery and roadside help, 24 hours a day.",
     areas: [
-      "Sheikh Zayed Road",
-      "Downtown Dubai",
-      "Dubai Marina & JLT",
-      "Deira & Bur Dubai",
-      "Business Bay",
-      "Dubai Festival City",
+      "Sheikh Zayed Road (E11)",
+      "Downtown Dubai & Business Bay",
+      "Dubai Marina, JLT & JBR",
+      "Deira, Bur Dubai & Al Rigga",
+      "Dubai Festival City & Al Kheeran",
+      "Al Barsha, JVC & Motor City",
+    ],
+    details: [
+      "Navigating a car breakdown in Dubai demands immediate response, particularly on major thoroughfares like Sheikh Zayed Road (E11), Al Khail Road (E44), and Sheikh Mohammed Bin Zayed Road (E311). High-speed multi-lane traffic requires safe vehicle positioning and prompt arrival. Operating out of our primary dispatch hub at Dubai Festival City Mall, Fast Track Recovery guarantees rapid response times across all key Dubai sectors.",
+      "Our flatbed tow trucks are engineered for damage-free transport of all vehicle classes—including sports cars with low ground clearance, luxury sedans, heavy 4x4 SUVs, electric vehicles, and commercial light trucks. Whether your engine has overheated in summer heat, your battery died in an underground parking garage in Dubai Marina, or you suffered a puncture near Downtown Dubai, our certified recovery operators handle your car with extreme care.",
+      "In addition to emergency towing, we offer full roadside assistance in Dubai including mobile battery jump starts, on-site replacement, flat tyre changing, fuel top-ups, and non-destructive car lockout services. We can deliver your vehicle directly to your home residence, authorized dealership service centers, or trusted repair workshops anywhere across Dubai and neighboring emirates.",
     ],
     faqs: [
       {
@@ -51,12 +57,17 @@ export const locations: Emirate[] = [
     intro:
       "Whether you break down on the Corniche, in Khalifa City, on Yas Island or out in Mussafah, our team provides fast towing and roadside assistance across Abu Dhabi. Cars, SUVs, vans and bikes recovered safely, any time of day or night.",
     areas: [
-      "Abu Dhabi Corniche",
-      "Khalifa City",
-      "Yas Island & Saadiyat",
-      "Mussafah",
-      "Al Reem Island",
-      "Airport Road",
+      "Abu Dhabi Corniche & Al Khalidiyah",
+      "Khalifa City & Masdar City",
+      "Yas Island & Saadiyat Island",
+      "Mussafah Industrial Area",
+      "Al Reem Island & Al Maryah",
+      "Airport Road & Sheikh Zayed Grand Mosque Area",
+    ],
+    details: [
+      "Abu Dhabi spans vast highway distances linking urban hubs like the Corniche and Yas Island to industrial districts like Mussafah and residential sectors in Khalifa City. A vehicular breakdown on Abu Dhabi-Dubai Highway (E11) or Sheikh Khalifa Bin Zayed Highway (E12) requires quick coordination to ensure driver safety and avoid heavy traffic fines.",
+      "Fast Track Recovery maintains active recovery fleets servicing Abu Dhabi 24 hours a day, 7 days a week. Our operators are familiar with all major landmarks, residential complexes, and commercial districts. We specialize in flatbed towing, inter-emirate vehicle transport, emergency jump-starts, battery replacements, and flat tyre repairs tailored for Abu Dhabi motorists.",
+      "Whether you need your vehicle towed to an agency garage in Mussafah or safely transported back to Dubai or Sharjah, our transparent pricing and prompt dispatch ensure you receive stress-free service regardless of your location in the capital.",
     ],
     faqs: [
       {
@@ -79,12 +90,17 @@ export const locations: Emirate[] = [
     intro:
       "Sharjah traffic and busy industrial roads mean breakdowns are common. From Al Nahda and Al Majaz to Muwaileh and the Industrial Area, our team reaches you quickly for towing, battery, tyre and fuel help across the emirate.",
     areas: [
-      "Al Nahda",
-      "Al Majaz",
-      "Muwaileh",
-      "Industrial Area",
-      "University City",
-      "Al Khan",
+      "Al Nahda & Al Taawun",
+      "Al Majaz & Corniche Street",
+      "Muwaileh & University City",
+      "Sharjah Industrial Areas 1-17",
+      "Al Khan & Al Qasimia",
+      "Al Dhaid Road & Sheikh Mohammed Bin Zayed Road",
+    ],
+    details: [
+      "Sharjah features some of the highest traffic density corridors in the Northern Emirates, connecting residential sectors like Al Nahda and Al Majaz with major commercial zones and University City. A vehicle breakdown during peak rush hours or on busy industrial routes demands swift, professional towing intervention.",
+      "Our Sharjah breakdown recovery units are strategically stationed near main traffic arteries to provide fast arrival times. We handle flatbed recovery for accident-damaged vehicles, mechanical breakdowns, transmission locks, and dead batteries across Sharjah Industrial Areas 1 to 17.",
+      "From simple roadside tyre changes on Al Taawun Street to full vehicle transport between Sharjah and Dubai, Fast Track Recovery offers 24/7 assistance backed by upfront pricing and polite customer service.",
     ],
     faqs: [
       {
@@ -107,12 +123,17 @@ export const locations: Emirate[] = [
     intro:
       "Our team provides fast, reliable towing and roadside assistance throughout Ajman, from Al Nuaimiya and Al Jurf to the Corniche and Emirates City. Whatever the problem, one call gets help on the way, day or night.",
     areas: [
-      "Al Nuaimiya",
-      "Al Jurf",
-      "Ajman Corniche",
-      "Emirates City",
-      "Al Rashidiya",
-      "Al Zahra",
+      "Al Nuaimiya 1, 2 & 3",
+      "Al Jurf Industrial Area",
+      "Ajman Corniche Road",
+      "Emirates City & Sheikh Maktoum Bin Rashid Street",
+      "Al Rashidiya & Al Bustan",
+      "Al Zahra & Hamriyah Border",
+    ],
+    details: [
+      "Ajman's coastal and urban layout means drivers frequently travel between Al Nuaimiya, Al Jurf, and neighboring emirates. Vehicle issues like overheated radiators, flat tyres, or dead starter batteries can occur unexpectedly along Ajman Corniche or main arterial routes.",
+      "Fast Track Recovery provides complete 24-hour car towing and recovery coverage in Ajman. Our modern flatbed fleet ensures your vehicle is loaded without any bumper contact or wheel rim damage, transporting it to your designated home address or local workshop.",
+      "We also provide rapid roadside jump-starts, battery replacements, emergency petrol delivery, and lockout help throughout Ajman. Drivers count on our transparent rates and immediate WhatsApp location response.",
     ],
     faqs: [
       {
@@ -135,12 +156,17 @@ export const locations: Emirate[] = [
     intro:
       "From RAK city and Al Nakheel to Al Hamra and Al Marjan Island, our team delivers dependable towing and roadside assistance across Ras Al Khaimah. Cars, SUVs, vans and bikes recovered safely, whenever you need us.",
     areas: [
-      "RAK City",
-      "Al Nakheel",
-      "Al Hamra",
+      "RAK City & Al Nakheel",
+      "Al Hamra Village",
       "Al Marjan Island",
-      "Al Dhait",
-      "Julphar",
+      "Al Dhait North & South",
+      "Jebel Jais Mountain Road Corridor",
+      "Julphar & Khuzam",
+    ],
+    details: [
+      "Ras Al Khaimah is renowned for scenic coastal resorts like Al Marjan Island and challenging mountain terrain near Jebel Jais. Long-distance driving and mountain ascents can strain vehicle cooling systems, tyres, and brakes, leading to unexpected roadside breakdowns.",
+      "Fast Track Recovery operates 24/7 vehicle towing services across all sectors of Ras Al Khaimah. Our specialized flatbed trucks are capable of recovering vehicles from mountain inclines, resort parking areas, highway corridors, and residential neighborhoods.",
+      "If you experience a flat tyre, dead battery, or mechanical fault anywhere in RAK, our dispatch team coordinates fast recovery to your preferred workshop or home anywhere in the UAE.",
     ],
     faqs: [
       {
@@ -163,12 +189,17 @@ export const locations: Emirate[] = [
     intro:
       "Fujairah's mountain roads and coastal routes can be tough on vehicles. From Fujairah City to Dibba and Al Faseel, our team provides safe towing and roadside recovery across the emirate, day and night.",
     areas: [
-      "Fujairah City",
-      "Dibba",
-      "Al Faseel",
-      "Sakamkam",
-      "Al Gurfah",
-      "Mountain roads",
+      "Fujairah City Centre",
+      "Dibba Al Fujairah",
+      "Al Faseel & Corniche",
+      "Sakamkam & Industrial Area",
+      "Al Gurfah & Merashid",
+      "Wadi Ham & Mountain Passes",
+    ],
+    details: [
+      "Fujairah's unique geography features coastal highways along the Gulf of Oman and mountain passes through the Hajar mountain range. Highway driving through wadis and winding roads can lead to tyre punctures, brake wear, and engine overheating.",
+      "Fast Track Recovery provides specialized 24/7 flatbed recovery throughout Fujairah, Dibba, and surrounding mountain routes. Our operators possess extensive experience securing vehicles on incline terrain and executing safe highway winching.",
+      "Whether you are a local resident or visiting Fujairah for the weekend, our team provides immediate assistance for towing, jump starts, tyre changes, and emergency fuel delivery.",
     ],
     faqs: [
       {
@@ -191,12 +222,17 @@ export const locations: Emirate[] = [
     intro:
       "Across Umm Al Quwain, from the city and Al Salamah to Falaj Al Mualla, our team is ready with fast towing and roadside assistance. Whatever leaves you stranded, one call brings reliable help to your location.",
     areas: [
-      "UAQ City",
-      "Al Salamah",
+      "UAQ City Centre & Old Town",
+      "Al Salamah 1, 2 & 3",
       "Falaj Al Mualla",
-      "Al Raas",
-      "King Faisal Road",
-      "Emirates Road",
+      "Al Raas & Marine Club Area",
+      "King Faisal Road Corridor",
+      "Emirates Road (E611) & E11 Passages",
+    ],
+    details: [
+      "Umm Al Quwain serves as a crucial transit emirate connecting Dubai and Sharjah to the northern destinations of RAK and Fujairah via Emirates Road (E611) and Sheikh Mohammed Bin Zayed Road (E311).",
+      "A breakdown in Umm Al Quwain requires prompt roadside response to ensure driver safety along high-speed corridors. Fast Track Recovery provides 24-hour flatbed towing and emergency assistance across UAQ city, Al Salamah, and inland zones like Falaj Al Mualla.",
+      "We deliver prompt battery jump starts, mobile tyre replacements, fuel drops, and damage-free vehicle recovery to your desired destination anywhere in the UAE.",
     ],
     faqs: [
       {
@@ -219,12 +255,17 @@ export const locations: Emirate[] = [
     intro:
       "In Al Ain, from Al Jimi and Al Muwaiji to Al Towayya and Hili, our team provides dependable towing and roadside recovery. Cars, SUVs, vans and bikes handled safely across the Garden City, any hour of the day.",
     areas: [
-      "Al Jimi",
-      "Al Muwaiji",
-      "Al Towayya",
-      "Hili",
-      "Al Mutawaa",
-      "Al Ain city centre",
+      "Al Jimi & Civic Centre",
+      "Al Muwaiji & Al Maqam",
+      "Al Towayya & Zakher",
+      "Hili & Sanaiya Industrial Zone",
+      "Jebel Hafeet Mountain Road",
+      "Al Ain City Centre & Green Mubazzarah",
+    ],
+    details: [
+      "Al Ain, known as the Garden City of the UAE, features broad avenues, extensive suburban districts, and the landmark Jebel Hafeet mountain highway. Desert climate conditions and high summer temperatures place heavy strain on car batteries, radiators, and tyres.",
+      "Fast Track Recovery delivers round-the-clock vehicle recovery and roadside assistance across all Al Ain districts—including Al Jimi, Al Muwaiji, Hili, Sanaiya, and Jebel Hafeet. Our flatbed tow trucks are fully equipped to transport cars, 4x4s, and motorcycles safely.",
+      "Whether you need a local tow to a Sanaiya workshop or long-distance transport from Al Ain to Abu Dhabi or Dubai, our operators deliver professional, affordable service 24 hours a day.",
     ],
     faqs: [
       {
