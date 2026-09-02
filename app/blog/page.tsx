@@ -7,7 +7,7 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
-  title: "Blog | Car Recovery Tips & Advice for UAE Drivers",
+  title: "Car Recovery Tips & News | Fast Track Recovery",
   description:
     "Practical advice for UAE drivers from Fast Track Recovery: what to do in a breakdown, towing costs, battery care in the heat and more.",
   alternates: { canonical: "/blog" },

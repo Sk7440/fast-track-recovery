@@ -2,12 +2,13 @@ import { site, services, locations } from "@/lib/site";
 
 /**
  * LocalBusiness schema — tells Google this is a real 24/7 towing business in the UAE.
+ * Uses AutoRepair + EmergencyService + LocalBusiness for maximum Google schema compliance.
  * Rendered site-wide from the root layout.
  */
 export function LocalBusinessJsonLd() {
   const data = {
     "@context": "https://schema.org",
-    "@type": ["AutomotiveBusiness", "LocalBusiness"],
+    "@type": ["AutoRepair", "EmergencyService", "LocalBusiness"],
     "@id": `${site.url}/#business`,
     name: site.name,
     description:
@@ -43,11 +44,24 @@ export function LocalBusinessJsonLd() {
       opens: "00:00",
       closes: "23:59",
     },
-    areaServed: locations.map((l) => ({ "@type": "City", name: l.name })),
-    makesOffer: services.map((s) => ({
-      "@type": "Offer",
-      itemOffered: { "@type": "Service", name: s.name, description: s.short },
+    areaServed: locations.map((l) => ({
+      "@type": "AdministrativeArea",
+      name: l.name,
     })),
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Vehicle Towing & Roadside Services",
+      itemListElement: services.map((s, index) => ({
+        "@type": "Offer",
+        position: index + 1,
+        itemOffered: {
+          "@type": "Service",
+          name: s.name,
+          description: s.short,
+          url: `${site.url}/services/${s.slug}`,
+        },
+      })),
+    },
   };
 
   return (
@@ -75,9 +89,12 @@ export function ServiceJsonLd({
     description,
     serviceType: name,
     url: `${site.url}/services/${slug}`,
-    areaServed: locations.map((l) => ({ "@type": "City", name: l.name })),
+    areaServed: locations.map((l) => ({
+      "@type": "AdministrativeArea",
+      name: l.name,
+    })),
     provider: {
-      "@type": "AutomotiveBusiness",
+      "@type": "AutoRepair",
       "@id": `${site.url}/#business`,
       name: site.name,
       telephone: site.phone.tel,
@@ -92,7 +109,7 @@ export function ServiceJsonLd({
   );
 }
 
-/** FAQPage schema for the home-page FAQ section (drives rich results). */
+/** FAQPage schema for FAQ blocks (drives Google Rich Snippets). */
 export function FaqJsonLd({ items }: { items: { q: string; a: string }[] }) {
   const data = {
     "@context": "https://schema.org",

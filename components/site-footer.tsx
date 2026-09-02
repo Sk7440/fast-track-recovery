@@ -5,6 +5,7 @@ import {
   MapPin,
   Clock,
   EnvelopeSimple,
+  BookOpen,
 } from "@phosphor-icons/react/ssr";
 import {
   site,
@@ -14,12 +15,13 @@ import {
   whatsappHref,
   mapLinkHref,
 } from "@/lib/site";
+import { posts } from "@/lib/blog";
 
 export function SiteFooter() {
   return (
     <footer className="bg-ink text-zinc-300">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-5">
           {/* Brand + contact */}
           <div className="lg:col-span-1">
             <p className="text-xl font-extrabold tracking-tight text-white">
@@ -77,6 +79,20 @@ export function SiteFooter() {
             </ul>
           </div>
 
+          {/* Driver Guides */}
+          <div>
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-white">Driver Guides</h3>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              {posts.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/blog/${p.slug}`} className="text-zinc-400 hover:text-white">
+                    {p.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           {/* Visit / hours */}
           <div>
             <h3 className="text-sm font-semibold uppercase tracking-wider text-white">Find Us</h3>
@@ -100,11 +116,13 @@ export function SiteFooter() {
           <p>
             &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <nav className="flex items-center gap-5">
+          <nav className="flex flex-wrap items-center gap-5">
             <Link href="/about" className="hover:text-white">About</Link>
             <Link href="/services" className="hover:text-white">Services</Link>
+            <Link href="/locations" className="hover:text-white">Areas</Link>
             <Link href="/blog" className="hover:text-white">Blog</Link>
             <Link href="/contact" className="hover:text-white">Contact</Link>
+            <a href="/llms.txt" target="_blank" className="hover:text-white">LLMS Info</a>
           </nav>
         </div>
       </div>

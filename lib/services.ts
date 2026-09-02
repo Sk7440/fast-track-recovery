@@ -33,7 +33,7 @@ export const services: Service[] = [
     icon: "Truck",
     image: "/images/4522fd78-23ae-4da6-bdaa-fc84942d234b.jpeg",
     imageAlt: "Fast Track Recovery flatbed tow truck loading a car at the workshop",
-    metaTitle: "Car Towing & Recovery in Dubai & UAE | 24/7 Flatbed Service",
+    metaTitle: "Car Towing & Recovery Dubai | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and vehicle recovery across the UAE. Safe flatbed transport for cars, SUVs, vans, bikes and light trucks. Call Fast Track Recovery now.",
     intro:
@@ -67,7 +67,7 @@ export const services: Service[] = [
     icon: "Lifebuoy",
     image: "/images/service-roadside-assistance.jpg",
     imageAlt: "Roadside assistance for a broken down car with the Dubai skyline behind",
-    metaTitle: "24/7 Roadside Assistance in Dubai & UAE | Fast Track Recovery",
+    metaTitle: "24/7 Roadside Assistance UAE | Fast Track Recovery",
     metaDescription:
       "Stranded on the road? Get 24/7 roadside assistance across the UAE for breakdowns, dead batteries, flat tyres, fuel and lockouts. Call now for fast help.",
     intro:
@@ -101,7 +101,7 @@ export const services: Service[] = [
     icon: "BatteryCharging",
     image: "/images/pexels-max-3737334-5562431.jpg",
     imageAlt: "Jumper cables connected to a car battery for a jump start",
-    metaTitle: "Car Battery Jump Start & Replacement in UAE | 24/7 Service",
+    metaTitle: "Car Battery Jump Start UAE | Fast Track Recovery",
     metaDescription:
       "Dead car battery? Fast Track Recovery offers 24/7 jump start and battery replacement across the UAE. Fast, mobile service that comes to you. Call now.",
     intro:
@@ -135,7 +135,7 @@ export const services: Service[] = [
     icon: "Tire",
     image: "/images/pexels-artem-balashevsky-651916235-22880409.jpg",
     imageAlt: "Close-up of a flat tyre on a car needing a roadside change",
-    metaTitle: "Flat Tyre Change & Puncture Repair in UAE | 24/7 Roadside",
+    metaTitle: "Flat Tyre Change & Repair | Fast Track Recovery",
     metaDescription:
       "Flat tyre on the road? Get a 24/7 mobile tyre change and puncture repair anywhere in the UAE. Fast Track Recovery comes to you. Call now.",
     intro:
@@ -169,7 +169,7 @@ export const services: Service[] = [
     icon: "GasPump",
     image: "/images/service-fuel-delivery.jpg",
     imageAlt: "Fast Track Recovery petrol delivery van refuelling a car in Dubai",
-    metaTitle: "Emergency Fuel Delivery in Dubai & UAE | 24/7 Petrol & Diesel",
+    metaTitle: "Emergency Fuel Delivery UAE | Fast Track Recovery",
     metaDescription:
       "Out of fuel on the road? Fast Track Recovery delivers emergency petrol or diesel to you anywhere in the UAE, 24/7. Call now and stay with your car.",
     intro:
@@ -203,7 +203,7 @@ export const services: Service[] = [
     icon: "LockKey",
     image: "/images/pexels-mix-and-match-studio-2662809-4930676.jpg",
     imageAlt: "Hand holding a car key next to a locked car door",
-    metaTitle: "Car Lockout Service in Dubai & UAE | 24/7 Unlock Assistance",
+    metaTitle: "Car Lockout Service UAE | Fast Track Recovery",
     metaDescription:
       "Locked your keys inside the car? Fast Track Recovery offers 24/7 lockout and unlock assistance across the UAE. Fast, careful help. Call now.",
     intro:
@@ -237,7 +237,7 @@ export const services: Service[] = [
     icon: "Wrench",
     image: "/images/pexels-artempodrez-8986132.jpg",
     imageAlt: "Car raised on a workshop lift for repairs and servicing",
-    metaTitle: "Garage & Workshop Services in UAE | Repairs via Fast Track",
+    metaTitle: "Garage & Repair Services UAE | Fast Track Recovery",
     metaDescription:
       "Need repairs after a breakdown? Fast Track Recovery connects you to a trusted garage network in the UAE and recovers your car straight to the workshop.",
     intro:
@@ -271,7 +271,7 @@ export const services: Service[] = [
     icon: "Drop",
     image: "/images/pexels-helen1-10446281.jpg",
     imageAlt: "Car going through an automatic car wash tunnel",
-    metaTitle: "Car Wash & Cleaning Service in UAE | Fast Track Recovery",
+    metaTitle: "Car Wash & Cleaning UAE | Fast Track Recovery",
     metaDescription:
       "Add a convenient car wash and cleaning to your service with Fast Track Recovery in the UAE. Keep your vehicle looking its best. Call to arrange.",
     intro:

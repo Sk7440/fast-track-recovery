@@ -17,7 +17,7 @@ export const locations: Emirate[] = [
     slug: "dubai",
     name: "Dubai",
     image: "/images/loc-dubai.jpg",
-    metaTitle: "Car Towing & Recovery in Dubai | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery in Dubai | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Dubai. Fast help on Sheikh Zayed Road, Downtown, Marina, Deira and across the city. Call Fast Track Recovery now.",
     intro:
@@ -45,7 +45,7 @@ export const locations: Emirate[] = [
     slug: "abu-dhabi",
     name: "Abu Dhabi",
     image: "/images/loc-abu-dhabi.jpg",
-    metaTitle: "Car Towing & Recovery in Abu Dhabi | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery Abu Dhabi | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Abu Dhabi. Fast roadside help on the Corniche, Khalifa City, Yas Island and Mussafah. Call Fast Track Recovery now.",
     intro:
@@ -73,7 +73,7 @@ export const locations: Emirate[] = [
     slug: "sharjah",
     name: "Sharjah",
     image: "/images/loc-sharjah.jpg",
-    metaTitle: "Car Towing & Recovery in Sharjah | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery Sharjah | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Sharjah. Fast help in Al Nahda, Al Majaz, Muwaileh and the Industrial Area. Call Fast Track Recovery now.",
     intro:
@@ -101,7 +101,7 @@ export const locations: Emirate[] = [
     slug: "ajman",
     name: "Ajman",
     image: "/images/loc-ajman.jpg",
-    metaTitle: "Car Towing & Recovery in Ajman | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery Ajman | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Ajman. Fast roadside help in Al Nuaimiya, Al Jurf and along the Corniche. Call Fast Track Recovery now.",
     intro:
@@ -129,7 +129,7 @@ export const locations: Emirate[] = [
     slug: "ras-al-khaimah",
     name: "Ras Al Khaimah",
     image: "/images/loc-ras-al-khaimah.jpg",
-    metaTitle: "Car Towing & Recovery in Ras Al Khaimah | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery RAK | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Ras Al Khaimah. Fast help in Al Nakheel, Al Hamra and Al Marjan Island. Call Fast Track Recovery now.",
     intro:
@@ -157,7 +157,7 @@ export const locations: Emirate[] = [
     slug: "fujairah",
     name: "Fujairah",
     image: "/images/loc-fujairah.jpg",
-    metaTitle: "Car Towing & Recovery in Fujairah | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery Fujairah | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Fujairah. Fast roadside help in Fujairah City, Dibba and along the mountain roads. Call Fast Track Recovery now.",
     intro:
@@ -185,7 +185,7 @@ export const locations: Emirate[] = [
     slug: "umm-al-quwain",
     name: "Umm Al Quwain",
     image: "/images/loc-umm-al-quwain.jpg",
-    metaTitle: "Car Towing & Recovery in Umm Al Quwain | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery UAQ | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Umm Al Quwain. Fast help in UAQ city, Al Salamah and Falaj Al Mualla. Call Fast Track Recovery now.",
     intro:
@@ -213,7 +213,7 @@ export const locations: Emirate[] = [
     slug: "al-ain",
     name: "Al Ain",
     image: "/images/loc-al-ain.jpg",
-    metaTitle: "Car Towing & Recovery in Al Ain | 24/7 Near You",
+    metaTitle: "Car Towing & Recovery Al Ain | Fast Track Recovery",
     metaDescription:
       "24/7 car towing and recovery in Al Ain. Fast roadside help in Al Jimi, Al Muwaiji, Al Towayya and Hili. Call Fast Track Recovery now.",
     intro:

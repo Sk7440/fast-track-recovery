@@ -18,8 +18,8 @@ const geistSans = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Fast Track Recovery | 24/7 Car Towing & Recovery in Dubai & UAE",
-    template: "%s | Fast Track Recovery",
+    default: "Fast Track Recovery | 24/7 Car Towing in Dubai & UAE",
+    template: "%s",
   },
   description:
     "24/7 car towing near you across the UAE. Fast, reliable recovery for cars, SUVs, vans and bikes, plus battery jump start, flat tyre, fuel delivery and lockout help. Call now.",

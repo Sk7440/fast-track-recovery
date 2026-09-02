@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, ArrowRight } from "@phosphor-icons/react/ssr";
+import { MapPin, ArrowRight, ShieldCheck, Clock, Truck } from "@phosphor-icons/react/ssr";
 import { locations } from "@/lib/site";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { CtaPair } from "@/components/cta-buttons";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
-  title: "Areas We Cover | Car Towing Across the UAE",
+  title: "Towing Service Areas in UAE | Fast Track Recovery",
   description:
     "Fast Track Recovery covers all seven emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain and Al Ain. 24/7 towing near you.",
   alternates: { canonical: "/locations" },
@@ -23,11 +23,10 @@ export default function LocationsIndexPage() {
         </div>
         <div className="mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16">
           <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            We cover all seven emirates
+            We cover all seven emirates across the UAE
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-zinc-600">
-            Wherever you break down in the UAE, help is close by. Choose your emirate to see towing
-            and recovery near you.
+            Wherever you break down in the United Arab Emirates, Fast Track Recovery has dispatched flatbed trucks nearby. Select your emirate below for location-specific dispatch times, local area coverage, and emergency roadside help.
           </p>
           <div className="mt-8">
             <CtaPair size="lg" />
@@ -58,16 +57,56 @@ export default function LocationsIndexPage() {
                     {l.name}
                   </span>
                 </div>
-                <div className="flex items-center justify-between p-5">
-                  <span className="text-sm text-zinc-600">24/7 towing &amp; recovery</span>
-                  <ArrowRight
-                    size={18}
-                    weight="bold"
-                    className="text-brand transition-transform group-hover:translate-x-1"
-                  />
+                <div className="p-5">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-brand">
+                    Areas Covered: {l.areas.slice(0, 3).join(", ")} &amp; more
+                  </p>
+                  <div className="mt-3 flex items-center justify-between">
+                    <span className="text-sm font-medium text-zinc-600">24/7 flatbed &amp; roadside</span>
+                    <ArrowRight
+                      size={18}
+                      weight="bold"
+                      className="text-brand transition-transform group-hover:translate-x-1"
+                    />
+                  </div>
                 </div>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SEO Content Enrichment */}
+      <section className="bg-white py-16 lg:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-3">
+            <div className="rounded-2xl border border-zinc-200 p-8 shadow-xs">
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-tint text-brand">
+                <Clock size={28} weight="fill" />
+              </span>
+              <h2 className="mt-5 text-xl font-bold text-ink">Rapid Dispatch Across Highways &amp; Cities</h2>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-600">
+                Breakdowns on Sheikh Zayed Road (E11), Sheikh Mohammed Bin Zayed Road (E311), and Emirates Road (E611) require fast response. Our dispatch center monitors UAE traffic corridors 24/7 to send the nearest recovery truck directly to your GPS location.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-zinc-200 p-8 shadow-xs">
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-tint text-brand">
+                <Truck size={28} weight="fill" />
+              </span>
+              <h2 className="mt-5 text-xl font-bold text-ink">Inter-Emirate Vehicle Transport</h2>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-600">
+                Need to move a disabled car from Abu Dhabi to Dubai, or recover a luxury vehicle from Ras Al Khaimah to a specialist garage in Sharjah? We handle inter-emirate flatbed towing safely with damage-free loading straps and hydraulic lifts.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-zinc-200 p-8 shadow-xs">
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-tint text-brand">
+                <ShieldCheck size={28} weight="fill" />
+              </span>
+              <h2 className="mt-5 text-xl font-bold text-ink">All Vehicle Types Handled</h2>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-600">
+                Whether you drive a sedan, heavy SUV, sports vehicle with low ground clearance, commercial van, or motorcycle, our fleet is fully equipped to tow your vehicle safely without bumper or undercarriage scratch.
+              </p>
+            </div>
           </div>
         </div>
       </section>

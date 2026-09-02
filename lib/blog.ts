@@ -28,7 +28,7 @@ export const posts: BlogPost[] = [
     readMins: 4,
     image: "/images/flatbed-roadside.jpg",
     imageAlt: "Car being recovered on a busy UAE highway",
-    metaTitle: "Car Breakdown on Sheikh Zayed Road? Do This First",
+    metaTitle: "Breakdown on Sheikh Zayed Road? Steps & Towing",
     metaDescription:
       "Broken down on Sheikh Zayed Road or another UAE highway? Follow these safety steps and know exactly who to call for fast recovery.",
     body: [
@@ -75,7 +75,7 @@ export const posts: BlogPost[] = [
     readMins: 5,
     image: "/images/hero-flatbed-dubai.png",
     imageAlt: "Flatbed tow truck with a car in Dubai",
-    metaTitle: "How Much Does Car Towing Cost in Dubai? Simple Guide",
+    metaTitle: "Car Towing Cost in Dubai Guide | Fast Track Recovery",
     metaDescription:
       "Wondering what car towing costs in Dubai and the UAE? Learn the main factors that affect the price and how to avoid hidden charges.",
     body: [
@@ -123,7 +123,7 @@ export const posts: BlogPost[] = [
     readMins: 4,
     image: "/images/motorcycle-recovery-night.png",
     imageAlt: "Roadside recovery in the UAE at night",
-    metaTitle: "Dead Car Battery in UAE Summer: Causes & Fixes",
+    metaTitle: "Dead Car Battery in UAE Summer: Fixes & Jump Start",
     metaDescription:
       "Car battery dead in the UAE heat? Learn why summer kills batteries, warning signs to watch for, and what to do when your car will not start.",
     body: [

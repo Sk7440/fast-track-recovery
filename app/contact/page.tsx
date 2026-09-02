@@ -6,7 +6,7 @@ import { ContactForm } from "@/components/contact-form";
 import { CallButton, WhatsappButton } from "@/components/cta-buttons";
 
 export const metadata: Metadata = {
-  title: "Contact Us | 24/7 Car Recovery in the UAE",
+  title: "Contact Fast Track Recovery | 24/7 Towing UAE",
   description:
     "Contact Fast Track Recovery any time. Call or WhatsApp 052 210 4350 for 24/7 car towing and roadside assistance across the UAE, or find us at Dubai Festival City.",
   alternates: { canonical: "/contact" },

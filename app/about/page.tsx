@@ -8,7 +8,7 @@ import { OtherServices } from "@/components/other-services";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
-  title: "About Us | Trusted 24/7 Car Recovery in the UAE",
+  title: "About Fast Track Recovery | 24/7 UAE Car Towing",
   description:
     "Fast Track Recovery is a UAE-based car towing and roadside assistance company. Learn about our 24/7 team, our coverage and why drivers across the UAE trust us.",
   alternates: { canonical: "/about" },

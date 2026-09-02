@@ -51,10 +51,11 @@ export default async function LocationPage({
     "@type": "Service",
     name: `Car Towing & Recovery in ${loc.name}`,
     description: loc.metaDescription,
+    serviceType: "Car Towing & Recovery",
     url: `${site.url}/locations/${loc.slug}`,
-    areaServed: { "@type": "City", name: loc.name },
+    areaServed: { "@type": "AdministrativeArea", name: loc.name },
     provider: {
-      "@type": "AutomotiveBusiness",
+      "@type": "AutoRepair",
       "@id": `${site.url}/#business`,
       name: site.name,
       telephone: site.phone.tel,
