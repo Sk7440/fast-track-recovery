@@ -26,7 +26,7 @@ export const posts: BlogPost[] = [
       "A breakdown on a fast, busy highway is dangerous. Here is a calm, step-by-step guide to staying safe and getting help quickly.",
     date: "2026-07-10",
     readMins: 4,
-    image: "/images/flatbed-roadside.jpg",
+    image: "/images/flatbed-roadside.webp",
     imageAlt: "Car being recovered on a busy UAE highway",
     metaTitle: "Breakdown on Sheikh Zayed Road? Steps & Towing",
     metaDescription:
@@ -73,7 +73,7 @@ export const posts: BlogPost[] = [
       "Towing prices can feel like a mystery. Here is what actually affects the cost and how to avoid surprise charges.",
     date: "2026-06-28",
     readMins: 5,
-    image: "/images/hero-flatbed-dubai.png",
+    image: "/images/hero-flatbed-dubai.webp",
     imageAlt: "Flatbed tow truck with a car in Dubai",
     metaTitle: "Car Towing Cost in Dubai Guide | Fast Track Recovery",
     metaDescription:
@@ -121,7 +121,7 @@ export const posts: BlogPost[] = [
       "Summer heat is the number one killer of car batteries in the UAE. Here is why it happens and how to handle it.",
     date: "2026-06-15",
     readMins: 4,
-    image: "/images/motorcycle-recovery-night.png",
+    image: "/images/motorcycle-recovery-night.webp",
     imageAlt: "Roadside recovery in the UAE at night",
     metaTitle: "Dead Car Battery in UAE Summer: Fixes & Jump Start",
     metaDescription:

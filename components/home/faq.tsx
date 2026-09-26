@@ -3,6 +3,14 @@ import { FaqJsonLd } from "@/components/structured-data";
 
 const faqs = [
   {
+    q: "Do you cover Abu Dhabi?",
+    a: "Yes. Fast Track Recovery operates 24/7 across all Abu Dhabi areas including the Corniche, Khalifa City, Yas Island, Saadiyat Island, Mussafah, Al Reem Island and Airport Road.",
+  },
+  {
+    q: "What is the phone number for car recovery in Abu Dhabi?",
+    a: "Call or WhatsApp Fast Track Recovery on 052 210 4350. We dispatch immediately to any Abu Dhabi location, 24 hours a day.",
+  },
+  {
     q: "Are you available 24/7?",
     a: "Yes. Fast Track Recovery operates 24 hours a day, 7 days a week, including weekends and public holidays across the UAE.",
   },

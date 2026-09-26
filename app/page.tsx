@@ -12,9 +12,9 @@ import { BlogPreview } from "@/components/home/blog-preview";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
-  title: "Fast Track Recovery | 24/7 Car Towing in Dubai & UAE",
+  title: "Fast Track Recovery | 24/7 Car Towing Dubai, Abu Dhabi & UAE",
   description:
-    "Need car towing near you? Fast Track Recovery offers 24/7 towing, vehicle recovery and roadside assistance across the UAE. Cars, SUVs, vans & bikes. Call or WhatsApp now.",
+    "Need car towing near you? Fast Track Recovery offers 24/7 towing, vehicle recovery and roadside assistance across Dubai, Abu Dhabi, Sharjah and all UAE emirates. Cars, SUVs, vans & bikes. Call or WhatsApp 052 210 4350 now.",
   alternates: { canonical: "/" },
 };
 

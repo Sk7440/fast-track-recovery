@@ -45,10 +45,11 @@ export default function AboutPage() {
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-zinc-900/5">
             <Image
-              src="/images/hero-flatbed-dubai.png"
+              src="/images/hero-flatbed-dubai.webp"
               alt="Fast Track Recovery flatbed tow truck in Dubai"
               fill
               priority
+              quality={80}
               sizes="(min-width: 1024px) 45vw, 100vw"
               className="object-cover object-bottom"
             />

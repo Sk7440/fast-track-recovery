@@ -200,7 +200,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-[72px] lg:px-8">
         <Link href="/" className="flex shrink-0 items-center" aria-label={`${site.name} home`}>
           <Image
-            src="/images/logo.jpg"
+            src="/images/logo.webp"
             alt={`${site.name}, ${site.tagline}`}
             width={200}
             height={56}

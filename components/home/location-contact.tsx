@@ -1,6 +1,7 @@
 import { MapPin, PhoneCall, Clock, EnvelopeSimple } from "@phosphor-icons/react/ssr";
-import { site, mapEmbedSrc, mapLinkHref } from "@/lib/site";
+import { site, mapLinkHref } from "@/lib/site";
 import { CallButton, WhatsappButton } from "@/components/cta-buttons";
+import { MapFacade } from "@/components/map-facade";
 
 export function LocationContact() {
   return (
@@ -72,17 +73,8 @@ export function LocationContact() {
             </div>
           </div>
 
-          {/* Map */}
-          <div className="overflow-hidden rounded-2xl border border-zinc-200 shadow-sm">
-            <iframe
-              title={`${site.name} location on Google Maps`}
-              src={mapEmbedSrc}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-full min-h-[340px] w-full"
-              allowFullScreen
-            />
-          </div>
+          {/* Map Facade */}
+          <MapFacade />
         </div>
       </div>
     </section>

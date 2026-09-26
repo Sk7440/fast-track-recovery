@@ -18,16 +18,20 @@ const geistSans = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Fast Track Recovery | 24/7 Car Towing in Dubai & UAE",
+    default: "Fast Track Recovery | 24/7 Car Towing Dubai, Abu Dhabi & UAE",
     template: "%s",
   },
   description:
-    "24/7 car towing near you across the UAE. Fast, reliable recovery for cars, SUVs, vans and bikes, plus battery jump start, flat tyre, fuel delivery and lockout help. Call now.",
+    "24/7 car towing near you across Dubai, Abu Dhabi and all UAE emirates. Fast, reliable recovery for cars, SUVs, vans and bikes, plus battery jump start, flat tyre, fuel delivery and lockout help. Call 052 210 4350 now.",
   keywords: [
     "car towing near me",
     "car towing services",
     "towing car nearby",
     "car recovery Dubai",
+    "car recovery Abu Dhabi",
+    "car towing Abu Dhabi",
+    "towing service Abu Dhabi",
+    "roadside assistance Abu Dhabi",
     "24/7 towing UAE",
     "roadside assistance Dubai",
     "flatbed recovery UAE",

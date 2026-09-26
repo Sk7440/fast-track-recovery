@@ -9,7 +9,7 @@ export function Coverage() {
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
         <div className="relative order-last aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-zinc-900/5 lg:order-first">
           <Image
-            src="/images/flatbed-roadside.jpg"
+            src="/images/flatbed-roadside.webp"
             alt="Fast Track Recovery flatbed truck loading a car on a UAE road"
             fill
             sizes="(min-width: 1024px) 45vw, 100vw"

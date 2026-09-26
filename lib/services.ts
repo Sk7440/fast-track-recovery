@@ -31,7 +31,7 @@ export const services: Service[] = [
     name: "Car Towing & Recovery",
     short: "Flatbed recovery for cars, SUVs, vans, bikes and light trucks.",
     icon: "Truck",
-    image: "/images/4522fd78-23ae-4da6-bdaa-fc84942d234b.jpeg",
+    image: "/images/4522fd78-23ae-4da6-bdaa-fc84942d234b.webp",
     imageAlt: "Fast Track Recovery flatbed tow truck loading a car at the workshop",
     metaTitle: "Car Towing & Recovery Dubai | Fast Track Recovery",
     metaDescription:
@@ -65,7 +65,7 @@ export const services: Service[] = [
     name: "Roadside Assistance",
     short: "24/7 breakdown help wherever you are stranded.",
     icon: "Lifebuoy",
-    image: "/images/service-roadside-assistance.jpg",
+    image: "/images/service-roadside-assistance.webp",
     imageAlt: "Roadside assistance for a broken down car with the Dubai skyline behind",
     metaTitle: "24/7 Roadside Assistance UAE | Fast Track Recovery",
     metaDescription:
@@ -99,7 +99,7 @@ export const services: Service[] = [
     name: "Battery Jump Start",
     short: "Dead battery? We jump start or replace it on the spot.",
     icon: "BatteryCharging",
-    image: "/images/pexels-max-3737334-5562431.jpg",
+    image: "/images/pexels-max-3737334-5562431.webp",
     imageAlt: "Jumper cables connected to a car battery for a jump start",
     metaTitle: "Car Battery Jump Start UAE | Fast Track Recovery",
     metaDescription:
@@ -133,7 +133,7 @@ export const services: Service[] = [
     name: "Flat Tyre Change",
     short: "Fast tyre change and puncture repair roadside.",
     icon: "Tire",
-    image: "/images/pexels-artem-balashevsky-651916235-22880409.jpg",
+    image: "/images/pexels-artem-balashevsky-651916235-22880409.webp",
     imageAlt: "Close-up of a flat tyre on a car needing a roadside change",
     metaTitle: "Flat Tyre Change & Repair | Fast Track Recovery",
     metaDescription:
@@ -167,7 +167,7 @@ export const services: Service[] = [
     name: "Fuel Delivery",
     short: "Ran out of fuel? We bring petrol or diesel to you.",
     icon: "GasPump",
-    image: "/images/service-fuel-delivery.jpg",
+    image: "/images/service-fuel-delivery.webp",
     imageAlt: "Fast Track Recovery petrol delivery van refuelling a car in Dubai",
     metaTitle: "Emergency Fuel Delivery UAE | Fast Track Recovery",
     metaDescription:
@@ -201,7 +201,7 @@ export const services: Service[] = [
     name: "Car Lockout Service",
     short: "Locked your keys inside? We get you back in.",
     icon: "LockKey",
-    image: "/images/pexels-mix-and-match-studio-2662809-4930676.jpg",
+    image: "/images/pexels-mix-and-match-studio-2662809-4930676.webp",
     imageAlt: "Hand holding a car key next to a locked car door",
     metaTitle: "Car Lockout Service UAE | Fast Track Recovery",
     metaDescription:
@@ -235,7 +235,7 @@ export const services: Service[] = [
     name: "Garage & Workshop",
     short: "Repairs and servicing through our trusted garage network.",
     icon: "Wrench",
-    image: "/images/pexels-artempodrez-8986132.jpg",
+    image: "/images/pexels-artempodrez-8986132.webp",
     imageAlt: "Car raised on a workshop lift for repairs and servicing",
     metaTitle: "Garage & Repair Services UAE | Fast Track Recovery",
     metaDescription:
@@ -269,7 +269,7 @@ export const services: Service[] = [
     name: "Car Wash",
     short: "Convenient car wash and cleaning add-on.",
     icon: "Drop",
-    image: "/images/pexels-helen1-10446281.jpg",
+    image: "/images/pexels-helen1-10446281.webp",
     imageAlt: "Car going through an automatic car wash tunnel",
     metaTitle: "Car Wash & Cleaning UAE | Fast Track Recovery",
     metaDescription:

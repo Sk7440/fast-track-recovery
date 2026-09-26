@@ -27,6 +27,11 @@ export function LocalBusinessJsonLd() {
     email: site.email,
     image: `${site.url}/images/hero-flatbed-dubai.png`,
     priceRange: "$$",
+    // TODO: Replace with your actual Google Business Profile URL once verified
+    // e.g. "https://g.page/r/YOUR_GBP_SHORT_URL" or Google Maps link
+    sameAs: [
+      `https://api.whatsapp.com/send?phone=${site.phone.whatsapp}`,
+    ],
     address: businessAddress,
     geo: {
       "@type": "GeoCoordinates",
