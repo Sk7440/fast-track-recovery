@@ -53,6 +53,9 @@ export const metadata: Metadata = {
     images: ["/images/hero-flatbed-dubai.png"],
   },
   robots: { index: true, follow: true },
+  verification: {
+    google: "Amp94lb5cNyf6_8n6hOE8XnGOxyJRYlhqOwEdW8Aqnk",
+  },
 };
 
 export const viewport: Viewport = {
