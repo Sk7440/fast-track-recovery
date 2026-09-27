@@ -10,13 +10,13 @@ import { FinalCta } from "@/components/home/final-cta";
 export const metadata: Metadata = {
   title: "About Fast Track Recovery | 24/7 UAE Car Towing",
   description:
-    "Fast Track Recovery is a UAE-based car towing and roadside assistance company. Learn about our 24/7 team, our coverage and why drivers across the UAE trust us.",
+    "Fast Track Recovery is a Dubai-based car towing and roadside assistance company. Learn about our 24/7 team, our coverage across Dubai and why drivers trust us.",
   alternates: { canonical: "/about" },
 };
 
 const values = [
   { icon: Clock, title: "Always available", body: "We answer and dispatch 24 hours a day, every day of the year." },
-  { icon: NavigationArrow, title: "UAE-wide reach", body: "All seven emirates covered, from city roads to highways." },
+  { icon: NavigationArrow, title: "Dubai-wide reach", body: "Every Dubai area covered, from city roads and highways to villa communities and Palm Jumeirah." },
   { icon: Truck, title: "Every vehicle", body: "Cars, SUVs, vans, bikes and light trucks handled with care." },
   { icon: HandCoins, title: "Honest pricing", body: "Clear prices agreed upfront, with no emergency mark-ups." },
 ];

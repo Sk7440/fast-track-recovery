@@ -160,7 +160,7 @@ export default async function LocationPage({
       <section className="bg-white py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-            We cover other emirates too
+            We cover other Dubai areas too
           </h2>
           <ul className="mt-8 flex flex-wrap gap-2.5">
             {others.map((l) => (

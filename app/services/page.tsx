@@ -8,9 +8,9 @@ import { CtaPair } from "@/components/cta-buttons";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
-  title: "Towing & Roadside Services UAE | Fast Track Recovery",
+  title: "Towing & Roadside Services Dubai | Fast Track Recovery",
   description:
-    "Explore Fast Track Recovery's 24/7 services across the UAE: car towing, roadside assistance, battery jump start, flat tyre, fuel delivery, lockout and more.",
+    "Explore Fast Track Recovery's 24/7 services across Dubai: car towing, roadside assistance, battery jump start, flat tyre, fuel delivery, lockout and more.",
   alternates: { canonical: "/services" },
 };
 
@@ -26,7 +26,7 @@ export default function ServicesIndexPage() {
             Complete vehicle recovery &amp; roadside services in the UAE
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-zinc-600">
-            From emergency flatbed towing and highway breakdown recovery to on-site battery jump starts, tyre repairs, fuel delivery, and car lockout assistance, Fast Track Recovery provides 24/7 coverage across all seven emirates.
+            From emergency flatbed towing and highway breakdown recovery to on-site battery jump starts, tyre repairs, fuel delivery, and car lockout assistance, Fast Track Recovery provides 24/7 coverage across all Dubai areas.
           </p>
           <div className="mt-8">
             <CtaPair size="lg" />
@@ -78,7 +78,7 @@ export default function ServicesIndexPage() {
                 {[
                   "Damage-free flatbed loading for high-end sports cars and heavy SUVs",
                   "Upfront pricing with no surprise surcharge or hidden emergency fees",
-                  "Coverage across Dubai, Abu Dhabi, Sharjah, Ajman, RAK, Fujairah & UAQ",
+                  "Full coverage across Dubai — Downtown, Marina, Deira, JVC, Al Barsha, Palm Jumeirah & more",
                   "Direct transport to your preferred garage, home, or dealership",
                 ].map((point) => (
                   <li key={point} className="flex items-start gap-3 text-sm text-zinc-700">

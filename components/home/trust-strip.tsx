@@ -2,7 +2,7 @@ import { Clock, NavigationArrow, Truck, HandCoins } from "@phosphor-icons/react/
 
 const items = [
   { icon: Clock, title: "24/7 Availability", sub: "Day, night & holidays" },
-  { icon: NavigationArrow, title: "All Over the UAE", sub: "All 7 emirates covered" },
+  { icon: NavigationArrow, title: "Across Dubai", sub: "100% Dubai coverage" },
   { icon: Truck, title: "Every Vehicle", sub: "Cars to light trucks" },
   { icon: HandCoins, title: "Upfront Pricing", sub: "No hidden charges" },
 ];

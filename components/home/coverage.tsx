@@ -10,7 +10,7 @@ export function Coverage() {
         <div className="relative order-last aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-zinc-900/5 lg:order-first">
           <Image
             src="/images/flatbed-roadside.webp"
-            alt="Fast Track Recovery flatbed truck loading a car on a UAE road"
+            alt="Fast Track Recovery flatbed truck loading a car on a Dubai road"
             fill
             sizes="(min-width: 1024px) 45vw, 100vw"
             className="object-cover"
@@ -19,11 +19,10 @@ export function Coverage() {
 
         <div>
           <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-            We cover all seven emirates
+            We cover all areas across Dubai
           </h2>
           <p className="mt-4 text-lg text-zinc-600">
-            Wherever you break down in the UAE, help is close by. Tap your emirate to see towing and
-            recovery near you.
+            Wherever you break down in Dubai, help is close by. With our central dispatch at Dubai Festival City, we reach every neighborhood and highway quickly. Tap an area to see towing and recovery near you.
           </p>
 
           <ul className="mt-7 flex flex-wrap gap-2.5">

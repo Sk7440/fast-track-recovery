@@ -162,7 +162,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you are already stuck, Fast Track Recovery offers 24/7 jump start and battery replacement across the UAE. One call and we come to you.",
+        text: "If you are already stuck, Fast Track Recovery offers 24/7 jump start and battery replacement across Dubai. One call and we come to you.",
       },
     ],
   },

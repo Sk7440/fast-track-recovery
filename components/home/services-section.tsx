@@ -13,7 +13,7 @@ export function ServicesSection() {
             One call solves any vehicle problem
           </h2>
           <p className="mt-4 text-lg text-zinc-600">
-            From a full flatbed recovery to a quick jump start, our team handles it all across the UAE.
+            From a full flatbed recovery to a quick jump start, our team handles it all across Dubai.
           </p>
         </div>
 

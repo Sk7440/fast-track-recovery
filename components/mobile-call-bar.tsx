@@ -6,13 +6,6 @@ export function MobileCallBar() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-zinc-200 bg-white shadow-[0_-4px_16px_rgba(0,0,0,0.08)] lg:hidden">
       <a
-        href={telHref}
-        className="flex items-center justify-center gap-2 bg-brand py-3.5 font-semibold text-white active:bg-brand-dark"
-      >
-        <PhoneCall size={20} weight="fill" />
-        Call Now
-      </a>
-      <a
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
@@ -20,6 +13,13 @@ export function MobileCallBar() {
       >
         <WhatsappLogo size={20} weight="fill" />
         WhatsApp
+      </a>
+            <a
+        href={telHref}
+        className="flex items-center justify-center gap-2 bg-brand py-3.5 font-semibold text-white active:bg-brand-dark"
+      >
+        <PhoneCall size={20} weight="fill" />
+        Call Now
       </a>
       <span className="sr-only">Call {site.phone.display}</span>
     </div>

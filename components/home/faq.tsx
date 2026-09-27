@@ -3,20 +3,24 @@ import { FaqJsonLd } from "@/components/structured-data";
 
 const faqs = [
   {
-    q: "Do you cover Abu Dhabi?",
-    a: "Yes. Fast Track Recovery operates 24/7 across all Abu Dhabi areas including the Corniche, Khalifa City, Yas Island, Saadiyat Island, Mussafah, Al Reem Island and Airport Road.",
+    q: "Where do you provide your car recovery services?",
+    a: "We provide 24/7 car towing, recovery, and roadside assistance exclusively across Dubai. Dispatched from our central hub at Dubai Festival City, we cover every district and highway in the emirate.",
   },
   {
-    q: "What is the phone number for car recovery in Abu Dhabi?",
-    a: "Call or WhatsApp Fast Track Recovery on 052 210 4350. We dispatch immediately to any Abu Dhabi location, 24 hours a day.",
+    q: "Do you provide services in other emirates like Abu Dhabi or Sharjah?",
+    a: "No. Our recovery fleet and roadside teams operate exclusively within Dubai to guarantee the fastest response times and dedicated local coverage.",
+  },
+  {
+    q: "What is the phone number for car recovery in Dubai?",
+    a: "Call or WhatsApp Fast Track Recovery on 052 210 4350. We dispatch immediately to any Dubai location, 24 hours a day.",
   },
   {
     q: "Are you available 24/7?",
-    a: "Yes. Fast Track Recovery operates 24 hours a day, 7 days a week, including weekends and public holidays across the UAE.",
+    a: "Yes. Fast Track Recovery operates 24 hours a day, 7 days a week, including weekends and public holidays across Dubai.",
   },
   {
-    q: "Which areas do you cover?",
-    a: "We cover all seven emirates including Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain and Al Ain.",
+    q: "Which Dubai areas do you cover?",
+    a: "We cover all of Dubai including Downtown, Business Bay, Dubai Marina, JBR, JLT, Deira, Bur Dubai, Al Barsha, JVC, Palm Jumeirah, Dubai South, and all highways like Sheikh Zayed Road (E11), Al Khail Road (E44), and MBZ Road (E311).",
   },
   {
     q: "What types of vehicles can you tow?",

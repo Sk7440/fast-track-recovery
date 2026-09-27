@@ -8,9 +8,9 @@ import { CtaPair } from "@/components/cta-buttons";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
-  title: "Towing Service Areas in UAE | Fast Track Recovery",
+  title: "Car Towing Service Areas in Dubai | Fast Track Recovery",
   description:
-    "Fast Track Recovery covers all seven emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain and Al Ain. 24/7 towing near you.",
+    "Fast Track Recovery provides 24/7 car towing and recovery exclusively across Dubai — Downtown, Marina, JBR, Deira, Bur Dubai, Al Barsha, JVC, Palm Jumeirah and all city areas. Fast help near you.",
   alternates: { canonical: "/locations" },
 };
 
@@ -23,10 +23,10 @@ export default function LocationsIndexPage() {
         </div>
         <div className="mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16">
           <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            We cover all seven emirates across the UAE
+            We cover all Dubai areas — exclusively
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-zinc-600">
-            Wherever you break down in the United Arab Emirates, Fast Track Recovery has dispatched flatbed trucks nearby. Select your emirate below for location-specific dispatch times, local area coverage, and emergency roadside help.
+            Fast Track Recovery operates exclusively across Dubai. Whether you break down on Sheikh Zayed Road, in a JVC villa, or on the Palm Jumeirah fronds, our fleet at Dubai Festival City dispatches the nearest flatbed to your GPS location. Select your area below for local coverage details and fast dispatch times.
           </p>
           <div className="mt-8">
             <CtaPair size="lg" />
@@ -86,16 +86,16 @@ export default function LocationsIndexPage() {
               </span>
               <h2 className="mt-5 text-xl font-bold text-ink">Rapid Dispatch Across Highways &amp; Cities</h2>
               <p className="mt-3 text-sm leading-relaxed text-zinc-600">
-                Breakdowns on Sheikh Zayed Road (E11), Sheikh Mohammed Bin Zayed Road (E311), and Emirates Road (E611) require fast response. Our dispatch center monitors UAE traffic corridors 24/7 to send the nearest recovery truck directly to your GPS location.
+                Breakdowns on Sheikh Zayed Road (E11), Al Khail Road (E44), and Sheikh Mohammed Bin Zayed Road (E311) require fast response. Our dispatch center at Dubai Festival City monitors Dubai traffic corridors 24/7 to send the nearest recovery truck directly to your GPS location.
               </p>
             </div>
             <div className="rounded-2xl border border-zinc-200 p-8 shadow-xs">
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-tint text-brand">
                 <Truck size={28} weight="fill" />
               </span>
-              <h2 className="mt-5 text-xl font-bold text-ink">Inter-Emirate Vehicle Transport</h2>
+              <h2 className="mt-5 text-xl font-bold text-ink">Dubai Area Specialist Transport</h2>
               <p className="mt-3 text-sm leading-relaxed text-zinc-600">
-                Need to move a disabled car from Abu Dhabi to Dubai, or recover a luxury vehicle from Ras Al Khaimah to a specialist garage in Sharjah? We handle inter-emirate flatbed towing safely with damage-free loading straps and hydraulic lifts.
+                Need to move a disabled car from JVC to a dealership in Al Quoz, or recover a luxury vehicle from Palm Jumeirah to a specialist garage in Business Bay? We handle flatbed towing safely across all Dubai areas with damage-free loading straps and hydraulic lifts.
               </p>
             </div>
             <div className="rounded-2xl border border-zinc-200 p-8 shadow-xs">

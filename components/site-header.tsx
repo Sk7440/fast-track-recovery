@@ -22,14 +22,14 @@ const serviceLinks: NavChild[] = [
 ];
 
 const areaLinks: NavChild[] = [
-  { label: "Dubai", href: "/locations/dubai" },
-  { label: "Abu Dhabi", href: "/locations/abu-dhabi" },
-  { label: "Sharjah", href: "/locations/sharjah" },
-  { label: "Ajman", href: "/locations/ajman" },
-  { label: "Ras Al Khaimah", href: "/locations/ras-al-khaimah" },
-  { label: "Fujairah", href: "/locations/fujairah" },
-  { label: "Umm Al Quwain", href: "/locations/umm-al-quwain" },
-  { label: "Al Ain", href: "/locations/al-ain" },
+  { label: "All Dubai Areas", href: "/locations/dubai" },
+  { label: "Downtown & Business Bay", href: "/locations/downtown-dubai" },
+  { label: "Dubai Marina & JBR", href: "/locations/dubai-marina" },
+  { label: "Sheikh Zayed Road (E11)", href: "/locations/sheikh-zayed-road" },
+  { label: "Deira & Bur Dubai", href: "/locations/deira-bur-dubai" },
+  { label: "Al Barsha & Al Sufouh", href: "/locations/al-barsha" },
+  { label: "JVC & Motor City", href: "/locations/jvc-motor-city" },
+  { label: "Palm Jumeirah", href: "/locations/palm-jumeirah" },
 ];
 
 const nav: NavItem[] = [

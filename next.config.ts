@@ -39,6 +39,46 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+
+  async redirects() {
+    return [
+      {
+        source: "/locations/abu-dhabi",
+        destination: "/locations",
+        permanent: true,
+      },
+      {
+        source: "/locations/sharjah",
+        destination: "/locations",
+        permanent: true,
+      },
+      {
+        source: "/locations/ajman",
+        destination: "/locations",
+        permanent: true,
+      },
+      {
+        source: "/locations/ras-al-khaimah",
+        destination: "/locations",
+        permanent: true,
+      },
+      {
+        source: "/locations/fujairah",
+        destination: "/locations",
+        permanent: true,
+      },
+      {
+        source: "/locations/umm-al-quwain",
+        destination: "/locations",
+        permanent: true,
+      },
+      {
+        source: "/locations/al-ain",
+        destination: "/locations",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

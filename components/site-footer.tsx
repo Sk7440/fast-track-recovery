@@ -28,7 +28,7 @@ export function SiteFooter() {
               FAST TRACK<span className="text-brand"> RECOVERY</span>
             </p>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-zinc-400">
-              24/7 car towing, recovery and roadside assistance across all seven emirates of the UAE.
+              24/7 car towing, recovery and roadside assistance across Dubai, UAE.
             </p>
             <div className="mt-5 space-y-3 text-sm">
               <a href={telHref} className="flex items-center gap-2.5 hover:text-white">
@@ -67,7 +67,7 @@ export function SiteFooter() {
 
           {/* Areas */}
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-white">Areas We Cover</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-white">Dubai Areas We Cover</h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {locations.map((l) => (
                 <li key={l.slug}>

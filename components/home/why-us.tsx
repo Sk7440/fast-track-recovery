@@ -9,8 +9,8 @@ const reasons = [
   },
   {
     icon: NavigationArrow,
-    title: "Coverage across the UAE",
-    body: "From Dubai to Abu Dhabi, Sharjah and beyond, we reach you wherever you are stranded.",
+    title: "Complete Dubai coverage",
+    body: "From Downtown and Dubai Marina to Deira, JVC, and Sheikh Zayed Road, we reach you wherever you are stranded in Dubai.",
   },
   {
     icon: Truck,
@@ -34,7 +34,7 @@ export function WhyUs() {
             Why Fast Track Recovery
           </span>
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-            The team drivers across the UAE actually rely on
+            The team Dubai drivers actually rely on
           </h2>
           <p className="mt-4 text-lg text-zinc-600">
             When your car lets you down, you need someone dependable, quick and honest. That is

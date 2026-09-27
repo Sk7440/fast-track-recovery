@@ -21,7 +21,7 @@ export function LocalBusinessJsonLd() {
     "@id": `${site.url}/#business`,
     name: site.name,
     description:
-      "24/7 car towing, vehicle recovery and roadside assistance for cars, SUVs, vans, bikes and light trucks across the UAE.",
+      "24/7 car towing, vehicle recovery and roadside assistance for cars, SUVs, vans, bikes and light trucks across Dubai, UAE.",
     url: site.url,
     telephone: site.phone.tel,
     email: site.email,

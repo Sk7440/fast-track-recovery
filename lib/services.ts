@@ -35,9 +35,9 @@ export const services: Service[] = [
     imageAlt: "Fast Track Recovery flatbed tow truck loading a car at the workshop",
     metaTitle: "Car Towing & Recovery Dubai | Fast Track Recovery",
     metaDescription:
-      "24/7 car towing and vehicle recovery across the UAE. Safe flatbed transport for cars, SUVs, vans, bikes and light trucks. Call Fast Track Recovery now.",
+      "24/7 car towing and vehicle recovery across Dubai. Safe flatbed transport for cars, SUVs, vans, bikes and light trucks. Call Fast Track Recovery now.",
     intro:
-      "Whether your car has broken down, been in an accident or simply will not start, our flatbed trucks recover it safely and take it wherever you need. We move cars, SUVs, vans, motorbikes and light trucks across the UAE, day and night.",
+      "Whether your car has broken down, been in an accident or simply will not start, our flatbed trucks recover it safely and take it wherever you need. We move cars, SUVs, vans, motorbikes and light trucks across Dubai, day and night.",
     included: [
       "Modern flatbed trucks that keep your vehicle damage free",
       "Recovery after breakdowns, accidents and engine failure",
@@ -69,7 +69,7 @@ export const services: Service[] = [
     imageAlt: "Roadside assistance for a broken down car with the Dubai skyline behind",
     metaTitle: "24/7 Roadside Assistance UAE | Fast Track Recovery",
     metaDescription:
-      "Stranded on the road? Get 24/7 roadside assistance across the UAE for breakdowns, dead batteries, flat tyres, fuel and lockouts. Call now for fast help.",
+      "Stranded on the road? Get 24/7 roadside assistance across Dubai for breakdowns, dead batteries, flat tyres, fuel and lockouts. Call now for fast help.",
     intro:
       "A breakdown never happens at a good time. Our roadside team comes to you fast, diagnoses the problem on the spot, and either gets you moving again or arranges recovery. One number covers every roadside emergency.",
     included: [
@@ -90,7 +90,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you help on highways?",
-        a: "Yes. We assist on highways, city roads and residential areas across all seven emirates, with safe handling in busy traffic.",
+        a: "Yes. We assist on highways, city roads and residential areas across all of Dubai, with safe handling in busy traffic.",
       },
     ],
   },
@@ -103,7 +103,7 @@ export const services: Service[] = [
     imageAlt: "Jumper cables connected to a car battery for a jump start",
     metaTitle: "Car Battery Jump Start UAE | Fast Track Recovery",
     metaDescription:
-      "Dead car battery? Fast Track Recovery offers 24/7 jump start and battery replacement across the UAE. Fast, mobile service that comes to you. Call now.",
+      "Dead car battery? Fast Track Recovery offers 24/7 jump start and battery replacement across Dubai. Fast, mobile service that comes to you. Call now.",
     intro:
       "UAE heat is hard on batteries, and a dead one can strike without warning. We come to you with the right equipment to jump start your car in minutes, and can supply and fit a new battery on the spot if yours is finished.",
     included: [
@@ -145,7 +145,7 @@ export const services: Service[] = [
       "Puncture repair where the tyre allows",
       "Safe handling in traffic and on highways",
       "Help if you have no usable spare, we recover the car",
-      "Available around the clock across the UAE",
+      "Available around the clock across Dubai",
     ],
     faqs: [
       {
@@ -179,7 +179,7 @@ export const services: Service[] = [
       "Enough fuel to reach the nearest station",
       "Fast response on highways and city roads",
       "No need to leave your vehicle unattended",
-      "Available 24 hours a day across the UAE",
+      "Available 24 hours a day across Dubai",
     ],
     faqs: [
       {
@@ -192,7 +192,7 @@ export const services: Service[] = [
       },
       {
         q: "Can you reach me on the highway?",
-        a: "Yes. We deliver fuel on highways, city roads and residential areas across all seven emirates.",
+        a: "Yes. We deliver fuel on highways, city roads and residential areas across all of Dubai.",
       },
     ],
   },
@@ -205,7 +205,7 @@ export const services: Service[] = [
     imageAlt: "Hand holding a car key next to a locked car door",
     metaTitle: "Car Lockout Service UAE | Fast Track Recovery",
     metaDescription:
-      "Locked your keys inside the car? Fast Track Recovery offers 24/7 lockout and unlock assistance across the UAE. Fast, careful help. Call now.",
+      "Locked your keys inside the car? Fast Track Recovery offers 24/7 lockout and unlock assistance across Dubai. Fast, careful help. Call now.",
     intro:
       "Locking your keys inside the car, especially with the engine running or a child inside, is an emergency. Our team reaches you quickly and works to open your vehicle carefully, without damage, so you can get on with your day.",
     included: [
@@ -213,7 +213,7 @@ export const services: Service[] = [
       "Priority response when a child or pet is inside",
       "Help when keys are locked in or lost",
       "Support for most common vehicle types",
-      "Available 24/7 across the UAE",
+      "Available 24/7 across Dubai",
     ],
     faqs: [
       {

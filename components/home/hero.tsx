@@ -16,13 +16,13 @@ export function Hero() {
           </span>
 
           <h1 className="mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            24/7 Car Towing & Recovery —{" "}
-            <span className="text-brand">Dubai, Abu Dhabi & All UAE</span>
+            24/7 Car Towing &amp; Recovery —{" "}
+            <span className="text-brand">Dubai, UAE</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-zinc-600">
-            Fast, safe recovery across Dubai, Abu Dhabi, Sharjah and every UAE emirate.
-            Cars, SUVs, vans and bikes — one call and we are on the way.
+            Fast, safe car recovery and roadside assistance across all Dubai areas.
+            Cars, SUVs, vans and bikes — one call and our nearest flatbed is on the way.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

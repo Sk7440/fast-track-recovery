@@ -32,7 +32,7 @@ export function Testimonials() {
             ))}
           </div>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
-            Drivers across the UAE trust us
+            Dubai drivers trust us
           </h2>
         </div>
 
